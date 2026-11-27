@@ -1,0 +1,13 @@
+{
+	"required": false,
+	"package": "pl.endernoch.hotbarnumbers.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"HudMixin",
+		"AbstractContainerScreenMixin",
+		"SlotWrapperAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}

@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "hotbar-numbers",
+	"version": "${version}",
+	"name": "Hotbar Numbers",
+	"description": "Draws the numbers 1-9 over the hotbar slots, on the HUD and in every inventory, in the game's font (or a resource pack's).",
+	"authors": [
+		"EnderNoch"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"mixins": [
+		"hotbar-numbers.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	},
+	"icon": "assets/hotbar-numbers/icon.png",
+	"contact": {
+		"sources": "https://github.com/EnderNoch/Hotbar-Numbers",
+		"issues": "https://github.com/EnderNoch/Hotbar-Numbers/issues"
+	}
+}
