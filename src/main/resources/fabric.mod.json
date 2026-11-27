@@ -21,5 +21,10 @@
 	"contact": {
 		"sources": "https://github.com/EnderNoch/Hotbar-Numbers",
 		"issues": "https://github.com/EnderNoch/Hotbar-Numbers/issues"
+	},
+	"entrypoints": {
+		"modmenu": [
+			"pl.endernoch.hotbarnumbers.ModMenuIntegration"
+		]
 	}
 }

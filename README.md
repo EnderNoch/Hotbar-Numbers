@@ -10,13 +10,38 @@ own, chests, furnaces, anvils, villagers, horses and both creative tabs.
 
 <p><img src="src/main/resources/assets/hotbar-numbers/icon.png" width="160" alt="Hotbar Numbers icon"></p>
 
+![The hotbar with the numbers over the items](screenshots/hotbar.png)
+
+![The creative inventory with the numbers on the hotbar row](screenshots/inventory.png)
+
+Tested on a MacBook Air M5 with Minecraft 26.3 and Fabric Loader 0.19.5, November 2026; the
+screenshots are taken in the game, with the
+[Dark OreUI Recreation](https://modrinth.com/resourcepack/dark-oreui-recreation) and
+[Monocraft Font](https://github.com/EnderNoch/Monocraft-Font) resource packs.
+
 ## Install
 
 1. Have a Minecraft 26.3 profile with [Fabric Loader](https://fabricmc.net/use/) — in the
    Modrinth App or Prism Launcher, just pick Fabric when creating the profile.
 2. Download the `.jar` from [Releases](https://github.com/EnderNoch/Hotbar-Numbers/releases)
    and put it in the profile's `mods` folder.
-3. Start the game. There is nothing to set up.
+3. Start the game. The numbers are there right away; size and opacity can be changed in the
+   settings (below).
+
+## Settings
+
+With [Mod Menu](https://modrinth.com/mod/modmenu) installed, open **Mods → Hotbar Numbers →
+settings** (the button next to the mod). Two sliders, like the game's own options:
+
+![The settings screen with the Size and Opacity sliders](screenshots/settings.png)
+
+- **Size** — 50% to 200% of the normal text size, in steps of 25%.
+- **Opacity** — 0% to 100%; at 0% (Off) the numbers are hidden.
+
+![The hotbar with the numbers at 150%](screenshots/hotbar-150.png)
+
+The settings are saved in `config/hotbar-numbers.json`, which can also be edited by hand without
+Mod Menu.
 
 ## Good to know
 
@@ -58,8 +83,14 @@ własnym, skrzyni, pieca, kowadła, wieśniaka, konia i w obu zakładkach trybu 
 
 Instalacja: profil Minecraft 26.3 z [Fabric Loaderem](https://fabricmc.net/use/) (w Modrinth App
 albo Prism Launcherze wystarczy wybrać Fabric przy tworzeniu profilu), potem plik `.jar`
-z [Releases](https://github.com/EnderNoch/Hotbar-Numbers/releases) do folderu `mods`. Niczego nie
-trzeba ustawiać.
+z [Releases](https://github.com/EnderNoch/Hotbar-Numbers/releases) do folderu `mods`. Cyfry są od
+razu; rozmiar i krycie zmienia się w ustawieniach: z [Mod Menu](https://modrinth.com/mod/modmenu)
+**Mody → Hotbar Numbers → ustawienia**, dwa suwaki jak w opcjach gry — **Rozmiar** (50–200%,
+co 25%) i **Krycie** (0–100%, przy 0% cyfry znikają). Zapisują się w
+`config/hotbar-numbers.json`.
+
+Sprawdzone na MacBooku Air M5 z Minecraftem 26.3 i Fabric Loaderem 0.19.5, listopad 2026; zrzuty
+są z gry, z paczkami Dark OreUI Recreation i Monocraft Font.
 
 - **Cyfry są pisane czcionką gry.** Jeśli paczka zasobów zmienia czcionkę, cyfry zmieniają się
   razem z nią — z [Monocraft Font](https://github.com/EnderNoch/Monocraft-Font) są w Monocraft,
