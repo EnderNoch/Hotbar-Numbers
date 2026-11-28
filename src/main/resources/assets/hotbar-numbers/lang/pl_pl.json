@@ -1,5 +1,8 @@
 {
 	"hotbar-numbers.options.title": "Hotbar Numbers",
 	"hotbar-numbers.options.size": "Rozmiar",
-	"hotbar-numbers.options.opacity": "Krycie"
+	"hotbar-numbers.options.opacity": "Krycie",
+	"hotbar-numbers.options.position": "Cyfry",
+	"hotbar-numbers.options.position.over": "Nad przedmiotami",
+	"hotbar-numbers.options.position.behind": "Za przedmiotami"
 }

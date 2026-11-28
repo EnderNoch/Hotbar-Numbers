@@ -1,5 +1,8 @@
 {
 	"hotbar-numbers.options.title": "Hotbar Numbers",
 	"hotbar-numbers.options.size": "Size",
-	"hotbar-numbers.options.opacity": "Opacity"
+	"hotbar-numbers.options.opacity": "Opacity",
+	"hotbar-numbers.options.position": "Numbers",
+	"hotbar-numbers.options.position.over": "Over Items",
+	"hotbar-numbers.options.position.behind": "Behind Items"
 }

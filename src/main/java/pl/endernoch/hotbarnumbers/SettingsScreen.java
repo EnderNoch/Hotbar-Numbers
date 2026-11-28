@@ -9,7 +9,7 @@ import net.minecraft.client.gui.screens.options.OptionsSubScreen;
 import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
 
-/** Settings in the look of the game's own options: two sliders and Done. */
+/** Settings in the look of the game's own options: two sliders, the position button and Done. */
 public class SettingsScreen extends OptionsSubScreen {
 	public SettingsScreen(Screen parent) {
 		super(parent, Minecraft.getInstance().options, Component.translatable("hotbar-numbers.options.title"));
@@ -36,7 +36,16 @@ public class SettingsScreen extends OptionsSubScreen {
 			config.opacity,
 			value -> config.opacity = value
 		);
+		OptionInstance<Boolean> position = OptionInstance.createBoolean(
+			"hotbar-numbers.options.position",
+			OptionInstance.noTooltip(),
+			(caption, behind) -> Options.genericValueLabel(caption, Component.translatable(
+				behind ? "hotbar-numbers.options.position.behind" : "hotbar-numbers.options.position.over")),
+			config.behindItems,
+			value -> config.behindItems = value
+		);
 		this.list.addSmall(size, opacity);
+		this.list.addBig(position);
 	}
 
 	private static Component percent(Component caption, int value) {

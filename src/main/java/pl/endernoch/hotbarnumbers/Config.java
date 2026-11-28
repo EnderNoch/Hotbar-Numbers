@@ -19,6 +19,8 @@ public final class Config {
 	public int size = 100;
 	/** Opacity in percent, 0-100; 0 hides the numbers. */
 	public int opacity = 100;
+	/** Draw the numbers behind the items instead of over them. */
+	public boolean behindItems = false;
 
 	public static Config get() {
 		if (instance == null) {

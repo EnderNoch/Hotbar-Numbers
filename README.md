@@ -2,9 +2,10 @@
 
 A small Fabric mod for Minecraft 26.3 that puts the numbers 1 to 9 on the hotbar slots, so you
 can see which key picks which slot. The number sits in the top left corner of the slot and is
-drawn over the item, with a shadow like the item count, so it stays readable on any item. It
-shows on the hotbar at the bottom of the screen and on the hotbar row of every inventory: your
-own, chests, furnaces, anvils, villagers, horses and both creative tabs.
+drawn over the item, with a shadow like the item count, so it stays readable on any item (or,
+if you prefer, behind it). It shows on the hotbar at the bottom of the screen and on the hotbar
+row of every inventory: your own, chests, furnaces, anvils, villagers, horses and both creative
+tabs.
 
 *[Po polsku niżej.](#po-polsku)*
 
@@ -31,12 +32,14 @@ screenshots are taken in the game, with the
 ## Settings
 
 With [Mod Menu](https://modrinth.com/mod/modmenu) installed, open **Mods → Hotbar Numbers →
-settings** (the button next to the mod). Two sliders, like the game's own options:
+settings** (the button next to the mod). Two sliders and a button, like the game's own options:
 
 ![The settings screen with the Size and Opacity sliders](screenshots/settings.png)
 
 - **Size** — 50% to 200% of the normal text size, in steps of 25%.
 - **Opacity** — 0% to 100%; at 0% (Off) the numbers are hidden.
+- **Numbers** — *Over Items* (the default) or *Behind Items*: the item then covers the number
+  where they overlap, like a number printed on the slot.
 
 ![The hotbar with the numbers at 150%](screenshots/hotbar-150.png)
 
@@ -86,7 +89,8 @@ albo Prism Launcherze wystarczy wybrać Fabric przy tworzeniu profilu), potem pl
 z [Releases](https://github.com/EnderNoch/Hotbar-Numbers/releases) do folderu `mods`. Cyfry są od
 razu; rozmiar i krycie zmienia się w ustawieniach: z [Mod Menu](https://modrinth.com/mod/modmenu)
 **Mody → Hotbar Numbers → ustawienia**, dwa suwaki jak w opcjach gry — **Rozmiar** (50–200%,
-co 25%) i **Krycie** (0–100%, przy 0% cyfry znikają). Zapisują się w
+co 25%) i **Krycie** (0–100%, przy 0% cyfry znikają), oraz przycisk **Cyfry**: *Nad przedmiotami*
+(domyślnie) albo *Za przedmiotami*. Zapisują się w
 `config/hotbar-numbers.json`.
 
 Sprawdzone na MacBooku Air M5 z Minecraftem 26.3 i Fabric Loaderem 0.19.5, listopad 2026; zrzuty
