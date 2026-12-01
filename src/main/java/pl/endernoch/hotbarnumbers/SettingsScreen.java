@@ -39,8 +39,9 @@ public class SettingsScreen extends OptionsSubScreen {
 		OptionInstance<Boolean> position = OptionInstance.createBoolean(
 			"hotbar-numbers.options.position",
 			OptionInstance.noTooltip(),
-			(caption, behind) -> Options.genericValueLabel(caption, Component.translatable(
-				behind ? "hotbar-numbers.options.position.behind" : "hotbar-numbers.options.position.over")),
+			// Cycle buttons put "Caption: " in front themselves, so only the value is returned here.
+			(caption, behind) -> Component.translatable(
+				behind ? "hotbar-numbers.options.position.behind" : "hotbar-numbers.options.position.over"),
 			config.behindItems,
 			value -> config.behindItems = value
 		);
