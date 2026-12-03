@@ -81,30 +81,72 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 Mały mod Fabric do Minecrafta 26.3, który wypisuje cyfry od 1 do 9 na slotach paska szybkiego
 dostępu, żeby było widać, który klawisz wybiera który slot. Cyfra stoi w lewym górnym rogu slotu
 i jest rysowana nad przedmiotem, z cieniem jak liczba przedmiotów, więc widać ją na każdym
-przedmiocie. Działa na pasku na dole ekranu i w rzędzie paska w każdym oknie z ekwipunkiem:
-własnym, skrzyni, pieca, kowadła, wieśniaka, konia i w obu zakładkach trybu kreatywnego.
+przedmiocie (albo, jeśli wolisz, za nim). Pokazuje się na pasku na dole ekranu i w rzędzie paska
+w każdym oknie z ekwipunkiem: własnym, skrzyni, pieca, kowadła, wieśniaka, konia i w obu
+zakładkach trybu kreatywnego.
 
-Instalacja: profil Minecraft 26.3 z [Fabric Loaderem](https://fabricmc.net/use/) (w Modrinth App
-albo Prism Launcherze wystarczy wybrać Fabric przy tworzeniu profilu), potem plik `.jar`
-z [Releases](https://github.com/EnderNoch/Hotbar-Numbers/releases) do folderu `mods`. Cyfry są od
-razu; rozmiar i krycie zmienia się w ustawieniach: z [Mod Menu](https://modrinth.com/mod/modmenu)
-**Mody → Hotbar Numbers → ustawienia**, dwa suwaki jak w opcjach gry — **Rozmiar** (50–200%,
-co 1%) i **Krycie** (0–100%, przy 0% cyfry znikają), oraz przycisk **Cyfry**: *Nad przedmiotami*
-(domyślnie) albo *Za przedmiotami*. Zapisują się w
-`config/hotbar-numbers.json`.
+<p><img src="src/main/resources/assets/hotbar-numbers/icon.png" width="160" alt="Ikona Hotbar Numbers"></p>
 
-Sprawdzone na MacBooku Air M5 z Minecraftem 26.3 i Fabric Loaderem 0.19.5, listopad 2026; zrzuty
-są z gry, z paczkami Dark OreUI Recreation i Monocraft Font.
+![Pasek z cyframi nad przedmiotami](screenshots/hotbar.png)
+
+![Ekwipunek trybu kreatywnego z cyframi w rzędzie paska](screenshots/inventory.png)
+
+Sprawdzony na MacBooku Air M5 z Minecraftem 26.3 i Fabric Loaderem 0.19.5, listopad 2026; zrzuty
+są zrobione w grze, z paczkami zasobów
+[Dark OreUI Recreation](https://modrinth.com/resourcepack/dark-oreui-recreation) i
+[Monocraft Font](https://github.com/EnderNoch/Monocraft-Font).
+
+### Instalacja
+
+1. Przygotuj profil Minecraft 26.3 z [Fabric Loaderem](https://fabricmc.net/use/): w Modrinth App
+   albo Prism Launcherze wystarczy wybrać Fabric przy tworzeniu profilu.
+2. Pobierz plik `.jar` z [Releases](https://github.com/EnderNoch/Hotbar-Numbers/releases) i wrzuć
+   go do folderu `mods` profilu.
+3. Uruchom grę. Cyfry są od razu; rozmiar i krycie zmienia się w ustawieniach (niżej).
+
+### Ustawienia
+
+Z zainstalowanym [Mod Menu](https://modrinth.com/mod/modmenu) otwórz **Mody → Hotbar Numbers →
+ustawienia** (przycisk obok moda). Dwa suwaki i przycisk, jak w opcjach samej gry:
+
+![Ekran ustawień z suwakami Rozmiar i Krycie](screenshots/settings.png)
+
+- **Rozmiar**: od 50% do 200% zwykłej wielkości tekstu, co 1%.
+- **Krycie**: od 0% do 100%; przy 0% (Wył.) cyfry są schowane.
+- **Cyfry**: *Nad przedmiotami* (domyślnie) albo *Za przedmiotami*: przedmiot zasłania wtedy
+  cyfrę tam, gdzie na siebie nachodzą, jak numer nadrukowany na slocie.
+
+![Pasek z cyframi w rozmiarze 150%](screenshots/hotbar-150.png)
+
+Ustawienia zapisują się w `config/hotbar-numbers.json`, który można też zmieniać ręcznie, bez
+Mod Menu.
+
+### Dobrze wiedzieć
 
 - **Cyfry są pisane czcionką gry.** Jeśli paczka zasobów zmienia czcionkę, cyfry zmieniają się
-  razem z nią — z [Monocraft Font](https://github.com/EnderNoch/Monocraft-Font) są w Monocraft,
+  razem z nią: z [Monocraft Font](https://github.com/EnderNoch/Monocraft-Font) są w Monocraft, a
   bez takiej paczki zwykłą czcionką Minecrafta.
-- **Działa z każdą paczką zasobów** — cyfry rysuje mod, nie są wklejone w teksturę, więc pasują
-  do ciemnych i jasnych paczek i niczego nie trzeba przerabiać.
-- **Fabric API nie jest potrzebne** — wystarczy sam Fabric Loader.
-- **Tylko po stronie klienta** — serwer go nie potrzebuje, działa na każdym serwerze.
-- **Aktualizacja Minecrafta nie wysypie przez niego gry** — jeśli Mojang zmieni pasek albo okna
-  ekwipunku, mod po prostu przestanie rysować, dopóki nie dostanie aktualizacji.
+- **Działa z każdą paczką zasobów.** Cyfry rysuje mod, nie są wklejone w teksturę, więc pasują do
+  ciemnych i jasnych paczek ekwipunku i niczego nie trzeba przerabiać.
+- **Fabric API nie jest potrzebne.** Mod używa tylko Fabric Loadera.
+- **Tylko po stronie klienta.** Serwery go nie potrzebują i go nie zauważają, więc działa na
+  każdym serwerze.
+- **Przyszła aktualizacja Minecrafta nie wysypie przez niego gry.** Jeśli Mojang zmieni pasek albo
+  okna ekwipunku, mod po prostu przestanie rysować, dopóki nie dostanie aktualizacji.
 
-Licencja MIT. To nie jest oficjalny produkt Minecraft; nie jest zatwierdzony przez Mojang ani
-Microsoft ani z nimi powiązany.
+### Budowanie
+
+Gradle i Fabric Loom potrzebują JDK 25:
+
+```
+./gradlew build
+```
+
+Mod ląduje w `build/libs/`.
+
+### Licencja
+
+MIT, zobacz [LICENSE](LICENSE).
+
+To nie jest oficjalny produkt Minecraft. Nie jest zatwierdzony przez Mojang ani Microsoft ani z
+nimi powiązany.
