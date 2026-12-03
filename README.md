@@ -77,6 +77,8 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 ## Po polsku
 
+*[In English above.](#user-content-hotbar-numbers)*
+
 Mały mod Fabric do Minecrafta 26.3, który wypisuje cyfry od 1 do 9 na slotach paska szybkiego
 dostępu, żeby było widać, który klawisz wybiera który slot. Cyfra stoi w lewym górnym rogu slotu
 i jest rysowana nad przedmiotem, z cieniem jak liczba przedmiotów, więc widać ją na każdym
