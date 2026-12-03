@@ -7,7 +7,7 @@ if you prefer, behind it). It shows on the hotbar at the bottom of the screen an
 row of every inventory: your own, chests, furnaces, anvils, villagers, horses and both creative
 tabs.
 
-*[Po polsku niżej.](#po-polsku)*
+*[Po polsku niżej.](#user-content-po-polsku)*
 
 <p><img src="src/main/resources/assets/hotbar-numbers/icon.png" width="160" alt="Hotbar Numbers icon"></p>
 
@@ -86,9 +86,9 @@ zakładkach trybu kreatywnego.
 
 <p><img src="src/main/resources/assets/hotbar-numbers/icon.png" width="160" alt="Ikona Hotbar Numbers"></p>
 
-![Pasek z cyframi nad przedmiotami](screenshots/hotbar.png)
+![Pasek z cyframi nad przedmiotami](screenshots/hotbar-pl.png)
 
-![Ekwipunek trybu kreatywnego z cyframi w rzędzie paska](screenshots/inventory.png)
+![Ekwipunek trybu kreatywnego z cyframi w rzędzie paska](screenshots/inventory-pl.png)
 
 Sprawdzony na MacBooku Air M5 z Minecraftem 26.3 i Fabric Loaderem 0.19.5, listopad 2026; zrzuty
 są zrobione w grze, w czystym profilu tylko z tym modem i Fabric API (do robienia zrzutów), bez
@@ -107,14 +107,14 @@ paczek zasobów.
 Z zainstalowanym [Mod Menu](https://modrinth.com/mod/modmenu) otwórz **Mody → Hotbar Numbers →
 ustawienia** (przycisk obok moda). Dwa suwaki i przycisk, jak w opcjach samej gry:
 
-![Ekran ustawień z suwakami Rozmiar i Krycie](screenshots/settings.png)
+![Ekran ustawień z suwakami Rozmiar i Krycie](screenshots/settings-pl.png)
 
 - **Rozmiar**: od 50% do 200% zwykłej wielkości tekstu, co 1%.
 - **Krycie**: od 0% do 100%; przy 0% (Wył.) cyfry są schowane.
 - **Cyfry**: *Nad przedmiotami* (domyślnie) albo *Za przedmiotami*: przedmiot zasłania wtedy
   cyfrę tam, gdzie na siebie nachodzą, jak numer nadrukowany na slocie.
 
-![Pasek z cyframi w rozmiarze 150%](screenshots/hotbar-150.png)
+![Pasek z cyframi w rozmiarze 150%](screenshots/hotbar-150-pl.png)
 
 Ustawienia zapisują się w `config/hotbar-numbers.json`, który można też zmieniać ręcznie, bez
 Mod Menu.
