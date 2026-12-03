@@ -22,7 +22,7 @@ public class SettingsScreen extends OptionsSubScreen {
 			"hotbar-numbers.options.size",
 			OptionInstance.noTooltip(),
 			SettingsScreen::percent,
-			new OptionInstance.IntRange(2, 8).xmap(step -> step * 25, percent -> percent / 25, true),
+			new OptionInstance.IntRange(50, 200),
 			Codec.intRange(50, 200),
 			config.size,
 			value -> config.size = value
@@ -31,7 +31,7 @@ public class SettingsScreen extends OptionsSubScreen {
 			"hotbar-numbers.options.opacity",
 			OptionInstance.noTooltip(),
 			(caption, value) -> value == 0 ? Options.genericValueLabel(caption, CommonComponents.OPTION_OFF) : percent(caption, value),
-			new OptionInstance.IntRange(0, 20).xmap(step -> step * 5, percent -> percent / 5, true),
+			new OptionInstance.IntRange(0, 100),
 			Codec.intRange(0, 100),
 			config.opacity,
 			value -> config.opacity = value

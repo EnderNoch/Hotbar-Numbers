@@ -36,7 +36,7 @@ settings** (the button next to the mod). Two sliders and a button, like the game
 
 ![The settings screen with the Size and Opacity sliders](screenshots/settings.png)
 
-- **Size** — 50% to 200% of the normal text size, in steps of 25%.
+- **Size** — 50% to 200% of the normal text size, in steps of 1%.
 - **Opacity** — 0% to 100%; at 0% (Off) the numbers are hidden.
 - **Numbers** — *Over Items* (the default) or *Behind Items*: the item then covers the number
   where they overlap, like a number printed on the slot.
@@ -89,7 +89,7 @@ albo Prism Launcherze wystarczy wybrać Fabric przy tworzeniu profilu), potem pl
 z [Releases](https://github.com/EnderNoch/Hotbar-Numbers/releases) do folderu `mods`. Cyfry są od
 razu; rozmiar i krycie zmienia się w ustawieniach: z [Mod Menu](https://modrinth.com/mod/modmenu)
 **Mody → Hotbar Numbers → ustawienia**, dwa suwaki jak w opcjach gry — **Rozmiar** (50–200%,
-co 25%) i **Krycie** (0–100%, przy 0% cyfry znikają), oraz przycisk **Cyfry**: *Nad przedmiotami*
+co 1%) i **Krycie** (0–100%, przy 0% cyfry znikają), oraz przycisk **Cyfry**: *Nad przedmiotami*
 (domyślnie) albo *Za przedmiotami*. Zapisują się w
 `config/hotbar-numbers.json`.
 
