@@ -16,9 +16,8 @@ tabs.
 ![The creative inventory with the numbers on the hotbar row](screenshots/inventory.png)
 
 Tested on a MacBook Air M5 with Minecraft 26.3 and Fabric Loader 0.19.5, November 2026; the
-screenshots are taken in the game, with the
-[Dark OreUI Recreation](https://modrinth.com/resourcepack/dark-oreui-recreation) and
-[Monocraft Font](https://github.com/EnderNoch/Monocraft-Font) resource packs.
+screenshots are taken in the game, in a clean profile with only this mod and Fabric API (for the
+screenshot tool), no resource packs.
 
 ## Install
 
@@ -92,9 +91,8 @@ zakładkach trybu kreatywnego.
 ![Ekwipunek trybu kreatywnego z cyframi w rzędzie paska](screenshots/inventory.png)
 
 Sprawdzony na MacBooku Air M5 z Minecraftem 26.3 i Fabric Loaderem 0.19.5, listopad 2026; zrzuty
-są zrobione w grze, z paczkami zasobów
-[Dark OreUI Recreation](https://modrinth.com/resourcepack/dark-oreui-recreation) i
-[Monocraft Font](https://github.com/EnderNoch/Monocraft-Font).
+są zrobione w grze, w czystym profilu tylko z tym modem i Fabric API (do robienia zrzutów), bez
+paczek zasobów.
 
 ### Instalacja
 
