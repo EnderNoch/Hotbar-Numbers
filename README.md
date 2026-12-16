@@ -1,6 +1,6 @@
 # Hotbar Numbers
 
-A small Fabric mod for Minecraft 26.3 that puts the numbers 1 to 9 on the hotbar slots, so you
+A small Fabric mod for Minecraft 26.4 that puts the numbers 1 to 9 on the hotbar slots, so you
 can see which key picks which slot. The number sits in the top left corner of the slot and is
 drawn over the item, with a shadow like the item count, so it stays readable on any item (or,
 if you prefer, behind it). It shows on the hotbar at the bottom of the screen and on the hotbar
@@ -21,7 +21,7 @@ screenshot tool), no resource packs.
 
 ## Install
 
-1. Have a Minecraft 26.3 profile with [Fabric Loader](https://fabricmc.net/use/) — in the
+1. Have a Minecraft 26.4 profile with [Fabric Loader](https://fabricmc.net/use/) — in the
    Modrinth App or Prism Launcher, just pick Fabric when creating the profile.
 2. Download the `.jar` from [Releases](https://github.com/EnderNoch/Hotbar-Numbers/releases)
    and put it in the profile's `mods` folder.
@@ -79,7 +79,7 @@ Not an official Minecraft product. Not approved by or associated with Mojang or 
 
 *[In English above.](#user-content-hotbar-numbers)*
 
-Mały mod Fabric do Minecrafta 26.3, który wypisuje cyfry od 1 do 9 na slotach paska szybkiego
+Mały mod Fabric do Minecrafta 26.4, który wypisuje cyfry od 1 do 9 na slotach paska szybkiego
 dostępu, żeby było widać, który klawisz wybiera który slot. Cyfra stoi w lewym górnym rogu slotu
 i jest rysowana nad przedmiotem, z cieniem jak liczba przedmiotów, więc widać ją na każdym
 przedmiocie (albo, jeśli wolisz, za nim). Pokazuje się na pasku na dole ekranu i w rzędzie paska
@@ -98,7 +98,7 @@ paczek zasobów.
 
 ### Instalacja
 
-1. Przygotuj profil Minecraft 26.3 z [Fabric Loaderem](https://fabricmc.net/use/): w Modrinth App
+1. Przygotuj profil Minecraft 26.4 z [Fabric Loaderem](https://fabricmc.net/use/): w Modrinth App
    albo Prism Launcherze wystarczy wybrać Fabric przy tworzeniu profilu.
 2. Pobierz plik `.jar` z [Releases](https://github.com/EnderNoch/Hotbar-Numbers/releases) i wrzuć
    go do folderu `mods` profilu.

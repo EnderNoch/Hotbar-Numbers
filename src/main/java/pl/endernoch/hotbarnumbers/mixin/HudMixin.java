@@ -1,6 +1,5 @@
 package pl.endernoch.hotbarnumbers.mixin;
 
-import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.Hud;
 import net.minecraft.world.entity.player.Player;
@@ -16,7 +15,7 @@ import pl.endernoch.hotbarnumbers.HotbarNumbers;
 abstract class HudMixin {
 	/** Over the items: after all of them, same positions as in Hud.extractItemHotbar. */
 	@Inject(method = "extractItemHotbar", at = @At("TAIL"))
-	private void hotbarNumbers$drawOver(GuiGraphicsExtractor graphics, DeltaTracker deltaTracker, CallbackInfo ci) {
+	private void hotbarNumbers$drawOver(GuiGraphicsExtractor graphics, CallbackInfo ci) {
 		if (Config.get().behindItems) {
 			return;
 		}
@@ -29,7 +28,7 @@ abstract class HudMixin {
 
 	/** Behind the items: just before each slot's item. The offhand slot never lands on the 20 px grid. */
 	@Inject(method = "extractSlot", at = @At("HEAD"))
-	private void hotbarNumbers$drawBehind(GuiGraphicsExtractor graphics, int x, int y, DeltaTracker deltaTracker, Player player,
+	private void hotbarNumbers$drawBehind(GuiGraphicsExtractor graphics, int x, int y, Player player,
 			ItemStack itemStack, int seed, CallbackInfo ci) {
 		if (!Config.get().behindItems || y != graphics.guiHeight() - 16 - 3) {
 			return;
